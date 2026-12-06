@@ -13,6 +13,12 @@ The image runs on Intel/AMD and ARM (Apple silicon) computers.
 
 ### Usage
 
+#### GitHub pages
+
+Using any browser, visit https://xilillusion.github.io/DSCI_522_dsci-individual-assignment-quarto-r/ 
+
+OR run it locally:
+
 #### Setup
 
 > On Windows or Mac, make sure Docker Desktop is running.
